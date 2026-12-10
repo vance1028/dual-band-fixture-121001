@@ -1,0 +1,3 @@
+line,window,observed_extent,min_focus,max_curvature,latest_step_sec
+wide,whole,12,0.007,0.55,28
+trim,central,8,0.009,0.6,18
