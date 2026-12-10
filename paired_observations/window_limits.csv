@@ -1,0 +1,5 @@
+region,fixture_case,max_abs_x_curvature
+central,smooth,0.1775324949983
+central,edge_variant,0.1775324949983
+outer,smooth,0.1239938395557
+outer,edge_variant,2.117317849911

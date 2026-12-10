@@ -3,3 +3,5 @@
 detectors.csv 记录各颜色的中心波长、读数背景、对比幅度、相位零点、饱和值和绝对读数误差。此台使用反射干涉光路，光程变化是实际板位移的二倍。像素按其整个矩形入光面报告平均强度。frames.csv 是在统一空间坐标时的两次曝光，各波段同一行列的坐标范围仅由本文件定义。本合成台没有额外像面模糊。
 reference.csv 记录独立对照的挠度及相应面载荷，供精度复验。settings.csv 是夹具几何，actuators.csv 给出可调整行程，station_limits.csv 给出下道工序的工位范围和阈值。孔径的 whole 位于 12 列及 12 行内，central 使用中间连续 8 列及 8 行。弯曲曲率绝对值以上限按归一化空间的倒数报告，min_focus 是可容许位移残差的绝对上限。
 在 Linux 配置 C++17 编译器及 CMake 3.16 或更新版本。CMake 构建完成后运行 CTest，或把任意一份 frames.csv 传给 fixture_probe 查看两个波段的饱和数与可用像素的平均读数。此入口只处理原始光学读数。
+
+paired_observations 是独立光路标定资料，记录两块边缘参考试片的双波段观测及其在中央窗口与外缘的横向曲率。两块材料的读数差可根据像素绝对误差核对。中央窗口和外缘的参考观测分别保存在 curvature_reference.csv 和 window_limits.csv。window_limits.csv 记录实测形式的曲率统计，工位容许值从相应 station_limits.csv 读取。
