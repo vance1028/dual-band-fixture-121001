@@ -1,0 +1,4 @@
+capture,operator_setup,acquisition_seconds,readout_deadline
+left_detail,leave_installation_in_place,11,14
+central_detail,leave_installation_in_place,5,14
+repeat_full,leave_installation_in_place,20,14

@@ -5,3 +5,5 @@ reference.csv 记录独立对照的挠度及相应面载荷，供精度复验。
 在 Linux 配置 C++17 编译器及 CMake 3.16 或更新版本。CMake 构建完成后运行 CTest，或把任意一份 frames.csv 传给 fixture_probe 查看两个波段的饱和数与可用像素的平均读数。此入口只处理原始光学读数。
 
 paired_observations 是独立光路标定资料，记录两块边缘参考试片的双波段观测及其在中央窗口与外缘的横向曲率。两块材料的读数差可根据像素绝对误差核对。中央窗口和外缘的参考观测分别保存在 curvature_reference.csv 和 window_limits.csv。window_limits.csv 记录实测形式的曲率统计，工位容许值从相应 station_limits.csv 读取。
+
+next_exposure 记录同一装夹未松开时可选的补拍窗口。一次还可补拍一个窗口，给定耗时是工位设备实测口径，从收到请求到帧可读。窗口时限不含准备新装夹的时间。trial_frames.csv 为两块参考试片在各窗口的独立观测，受光矩形、相位及读数不确定度均在来件中给出。next_jobs.csv 记录下道任务已有的时点。装夹容差、背景变化和允许载荷包络见 fixture_limits.csv。外缘参考区指左侧 x 从 0.125 到 0.25、y 从 0.25 到 0.75 的区域；此处可存在与大孔径光学读数不敏感的窄接触变化。

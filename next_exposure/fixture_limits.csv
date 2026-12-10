@@ -1,0 +1,7 @@
+property,lower,upper,units
+plate_rigidity,0.9,1.1,relative
+edge_contact_pressure,-18000,18000,reference
+main_contact_pressure,-20,20,reference
+projected_dark_offset,-0.002,0.002,intensity
+pose_x_translation,-0.0015,0.0015,normalized
+pose_y_translation,-0.0015,0.0015,normalized

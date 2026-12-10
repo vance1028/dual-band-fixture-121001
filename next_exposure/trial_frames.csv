@@ -1,0 +1,7 @@
+capture,trial_case,band,min_x,max_x,min_y,max_y,wavelength,phase,absolute_error,intensity,acquisition_seconds
+left_detail,smooth,blue,0.166,0.178,0.493,0.505,0.05,0.89,0.00012,0.6221442431045,11
+left_detail,edge_variant,blue,0.166,0.178,0.493,0.505,0.05,0.89,0.00012,0.6186448726437,11
+central_detail,smooth,blue,0.514,0.526,0.494,0.506,0.05,0.89,0.00012,0.330001409555,5
+central_detail,edge_variant,blue,0.514,0.526,0.494,0.506,0.05,0.89,0.00012,0.330001409555,5
+repeat_full,smooth,blue,0.15,0.85,0.15,0.85,0.05,0.89,0.009,0.5188435933003,20
+repeat_full,edge_variant,blue,0.15,0.85,0.15,0.85,0.05,0.89,0.009,0.5187857353441,20
