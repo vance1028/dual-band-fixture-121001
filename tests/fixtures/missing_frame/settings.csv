@@ -1,0 +1,2 @@
+plate_length,plate_width,bending_rigidity,opening_min_x,opening_max_x,opening_min_y,opening_max_y
+1,1,1,0.125,0.875,0.125,0.875
