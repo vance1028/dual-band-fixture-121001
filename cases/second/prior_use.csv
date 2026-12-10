@@ -1,0 +1,4 @@
+aperture_id,sensor_readout,working_distance,exposure_slot
+wide,detector_a,0.24,normal
+wide,detector_a,0.37,fast
+narrow,detector_a,1.24,faint
